@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#f6dcc0"/>
+      <stop offset="45%" stop-color="#e0b58d"/>
+      <stop offset="100%" stop-color="#8d6440"/>
+    </radialGradient>
+    <radialGradient id="spark" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#fff8e6" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#fff8e6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="4"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <rect width="800" height="800" fill="url(#spark)"/>
+  <g fill="#fff3d6" opacity="0.85">
+    <path d="M400 180c8 108 72 172 180 180-108 8-172 72-180 180-8-108-72-172-180-180 108-8 172-72 180-180Z"/>
+  </g>
+  <g fill="#fff3d6" opacity="0.45">
+    <path d="M190 380c5 68 45 107 113 112-68 5-108 44-113 112-5-68-44-107-112-112 68-5 107-44 112-112Z"/>
+    <path d="M620 420c4 54 36 85 90 89-54 4-86 35-90 89-4-54-35-85-89-89 54-4 86-35 89-89Z"/>
+  </g>
+  <text x="400" y="660" font-family="Georgia, serif" font-size="42" fill="#5d4128" opacity="0.6" text-anchor="middle">MEMORY 12</text>
+  <rect width="800" height="800" filter="url(#grain)" opacity="0.12"/>
+</svg>
