@@ -9,7 +9,7 @@ const config = {
   birthdayHighlightDate: "Aug 5",
   countdownTargetDate: "2027-08-05T00:00:00+05:30",
   skipCountdownDefault: false,
-  ageTransition: { from: 22, to: 23 },
+  ageTransition: { from: 17, to: 18 },
   audio: {
     title: "Sweety Song",
     subtitle: "Birthday Playlist",
